@@ -1,0 +1,8 @@
+﻿name: Ejemplo simple
+on: push
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Mostrar mensaje
+        run: echo "Hola, GitHub Actions está funcionando"
